@@ -40,7 +40,7 @@ c)Reverse all the words in sentence
 
 **Output:**
 
-![](https://github.com/saismaran33/Python-Lab-Assignments/blob/master/Lab-Assignment-1/Documentation/p2_o1.PNG)
+![](https://github.com/saismaran33/Python-Lab-Assignments/blob/master/Lab-Assignment-1/Documentation/p2_o1.png)
 
 
 
